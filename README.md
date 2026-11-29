@@ -1,0 +1,1 @@
+# CPS_project_bandai_gundam_IP_revenue_predict_model-and-application
